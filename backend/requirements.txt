@@ -1,0 +1,8 @@
+# Required Python packages for the AI Agent Portal project
+Flask
+requests
+numpy
+pandas
+scikit-learn
+tensorflow
+# Add any additional dependencies here
